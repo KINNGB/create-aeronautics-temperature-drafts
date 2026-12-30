@@ -1,0 +1,17 @@
+/heatdebug
+/fill ~ ~ ~ ~10 ~7 ~10 minecraft:air
+/fill ~ ~ ~ ~7 ~7 ~7 minecraft:air
+/fill ~ ~ ~ ~5 ~7 ~5 minecraft:air
+/fill ~ ~ ~ ~4 ~2 ~4
+/fill ~ ~ ~ ~4 ~2 ~4 minecraft:air
+/heatdebug
+/fill ~ ~ ~ ~5 ~-15 ~5
+/fill ~ ~ ~ ~5 ~-15 ~5 minecraft:air
+/heatdebug
+/fill ~ ~ ~ ~2 ~ ~2
+/fill ~ ~ ~ ~2 ~ ~2 minecraft:air
+/fill ~ ~ ~ ~10 ~-16 ~10 minecraft:air
+/heatdebug
+/locate biome minecraft:snowy_taiga
+/tp @s 643 65 -591
+/heatdebug
