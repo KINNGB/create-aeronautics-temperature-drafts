@@ -85,7 +85,7 @@ public class HeatSystem {
         data.boost = boost;
 
         // комната нужна только для дыма
-        RoomScanner.Room room = RoomScanner.scan(level, pos);
+        RoomScanner.Room room = grid.roomAt(player.getUUID(), level, pos);
         data.roomVolume = room.sealed() ? room.volume() : -1;
         data.smoke = room.sealed() ? updateSmoke(level, room) : 0.0;
 

@@ -17,12 +17,10 @@ public class HeatSourceRegistry {
     static {
         //        блок                  сила  дальность  дым
         register(Blocks.CAMPFIRE,        15,   8,        true);
-        register(Blocks.SOUL_CAMPFIRE,   10,   6,        true);
         register(Blocks.FURNACE,         10,   7,        true);
         register(Blocks.SMOKER,          10,   6,        true);
         register(Blocks.BLAST_FURNACE,   14,   8,        true);
-        register(Blocks.LAVA,            20,  10,        false);
-        register(Blocks.MAGMA_BLOCK,      6,   5,        false);
+        // lava, magma and soul campfire are intentionally not registered for now
         // будущий очаг: register(МОЙ_ОЧАГ, 60, 12, true); дальность не больше HeatField.RADIUS
     }
 
