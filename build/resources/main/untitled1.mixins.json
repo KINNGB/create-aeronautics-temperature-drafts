@@ -1,7 +1,0 @@
-{
-  "required": true,
-  "package": "com.atmosphere.untitled1.mixin",
-  "compatibilityLevel": "JAVA_21",
-  "mixins": ["ServerLevelMixin"],
-  "injectors": { "defaultRequire": 1 }
-}
